@@ -1,5 +1,7 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0F766E&height=168&section=header&text=Katakam%20Likith%20Kumar&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=SECURITY%20OPERATIONS%20%20%2F%20%20RISK%20%26%20COMPLIANCE&descAlignY=59&descSize=16" alt="Katakam Likith Kumar — Security Operations and GRC"/>
+<h1>Katakam Likith Kumar</h1>
+
+**Security Operations · Governance, Risk & Compliance**
 
 **Hyderabad, India** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/likithkumarkatakam/) &nbsp; · &nbsp; [All repositories](https://github.com/pchackmetry?tab=repositories)
 
