@@ -1,13 +1,13 @@
 <div align="center">
 <h1>Katakam Likith Kumar</h1>
 
-**Security Operations · Governance, Risk & Compliance**
+**Security Operations · OSINT · Governance, Risk & Compliance**
 
 **Hyderabad, India** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/likithkumarkatakam/) &nbsp; · &nbsp; [All repositories](https://github.com/pchackmetry?tab=repositories)
 
 </div>
 
-I’m an Information Security graduate seeking **entry-level SOC analyst and GRC roles**. In my Windows labs, I investigate which user and process triggered an alert. In my risk assessments, I document what could go wrong, which controls could reduce the risk and who owns the follow-up.
+I’m an Information Security graduate seeking **entry-level roles in security operations, OSINT and GRC**. In my Windows labs, I investigate which user and process triggered an alert. In my risk assessments, I document what could go wrong, which controls could reduce the risk and who owns the follow-up.
 
 ## Featured investigation · PowerShell in Splunk
 
@@ -16,6 +16,13 @@ I’m an Information Security graduate seeking **entry-level SOC analyst and GRC
 The lab report leaves the verdict open. The event confirms that PowerShell ran. Determining intent requires more context about the user’s actions.
 
 [Detection query](https://github.com/pchackmetry/splunk-security-validator/blob/main/queries/powershell_detection.md) &nbsp; → &nbsp; [Triage playbook](https://github.com/pchackmetry/splunk-security-validator/blob/main/docs/investigation_playbook.md) &nbsp; → &nbsp; [Investigation report](https://github.com/pchackmetry/splunk-security-validator/blob/main/reports/powershell_investigation.md)
+
+## Open-source intelligence (OSINT)
+
+During my Cyber Lab internship with Women Safety Wing Telangana, I used public sources to support supervised case documentation. My public portfolio uses separate examples.
+
+- **[India Cyber Events](https://github.com/pchackmetry/india-cyber-events-osint)** — A Python pipeline that screens public cybersecurity event listings, tracks previous alerts and sends updates through Telegram.
+- **[Digital arrest scams in India](https://github.com/pchackmetry/india-cyber-events-osint#research-sample)** — A comparison of two Ministry of Home Affairs replies that explains why blocked account totals cannot establish how many scams occurred. [View the research template](https://github.com/pchackmetry/india-cyber-events-osint#brief-template).
 
 ## Selected projects
 
@@ -34,7 +41,7 @@ Hyderabad · October 2026–present
 
 **Cyber Lab Intern · Women Safety Wing Telangana**  
 Hyderabad · June 2025  
-Supported supervised case handling by gathering information from open sources (OSINT) and documenting findings.
+
 
 **Chandigarh University** · Information Security, Class of 2026
 
