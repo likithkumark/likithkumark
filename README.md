@@ -1,51 +1,42 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0F766E&height=205&section=header&text=Katakam%20Likith%20Kumar&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=CYBERSECURITY%20%20%2F%20%20GRC%20%20%2F%20%20AI%20AUTOMATION&descAlignY=59&descSize=16" alt="Katakam Likith Kumar — Cybersecurity, GRC and AI automation"/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1800&color=159D91&center=true&vCenter=true&width=560&lines=Investigating+Windows+endpoint+activity;Building+tools+for+audit+readiness;Exploring+AI+governance" alt="Endpoint detection · Audit readiness · AI governance"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0F766E&height=168&section=header&text=Katakam%20Likith%20Kumar&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=SECURITY%20OPERATIONS%20%20%2F%20%20RISK%20%26%20COMPLIANCE&descAlignY=59&descSize=16" alt="Katakam Likith Kumar — Security Operations and GRC"/>
+
+**Hyderabad, India** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/likithkumarkatakam/) &nbsp; · &nbsp; [All repositories](https://github.com/pchackmetry?tab=repositories)
+
 </div>
 
-<p align="center"><strong>Hyderabad, India</strong> · <a href="https://www.linkedin.com/in/likithkumarkatakam/">Connect on LinkedIn</a></p>
+I’m an Information Security graduate seeking **entry-level SOC analyst and GRC roles**. In my Windows labs, I investigate which user and process triggered an alert. In my risk assessments, I document what could go wrong, which controls could reduce the risk and who owns the follow-up.
 
-## About me
+## Featured investigation · PowerShell in Splunk
 
-I'm an Information Security graduate from Chandigarh University (2026) and an ITES Trainer at Nirmaan Organization. I build monitoring labs to trace Windows activity from the first alert through investigation. I'm looking for entry-level roles in **security operations** and **governance, risk and compliance (GRC)**.
+**Was this routine administration or activity worth escalating?** My SPL query flags PowerShell launches using Sysmon process creation events (Event ID 1). The investigation starts with the account, parent process and command line, then checks related file and network activity.
 
-## Experience
+The lab report leaves the verdict open. The event confirms that PowerShell ran. Determining intent requires more context about the user’s actions.
 
-- **ITES Trainer · Nirmaan Organization** — Hyderabad, October 2026–present
-- **Cyber Lab Intern · Women Safety Wing Telangana** — Hyderabad, June 2025. I supported supervised case handling, gathered information from open sources (OSINT) and documented findings.
+[Detection query](https://github.com/pchackmetry/splunk-security-validator/blob/main/queries/powershell_detection.md) &nbsp; → &nbsp; [Triage playbook](https://github.com/pchackmetry/splunk-security-validator/blob/main/docs/investigation_playbook.md) &nbsp; → &nbsp; [Investigation report](https://github.com/pchackmetry/splunk-security-validator/blob/main/reports/powershell_investigation.md)
 
-## Featured work
+## Selected projects
 
-### [Splunk Security Validator](https://github.com/pchackmetry/splunk-security-validator)
+| Project | What I worked on |
+| :--- | :--- |
+| [Windows Decoy File SOC Detector](https://github.com/pchackmetry/windows-decoy-file-soc-detector) | Used Windows auditing, Sysmon and Python to trace access to a decoy file back to a user and process. |
+| [GRC case studies](https://github.com/pchackmetry/GRC-Projects) | Scored risks for a fictional healthcare SaaS provider, recommended controls and tracked remediation owners. The portfolio also covers SOC 2 readiness and CIS Controls. |
+| Wazuh and Suricata home lab | Integrated Suricata alerts with Windows logs in Wazuh and configured vulnerability detection on Windows Server 2022. |
 
-I wrote Splunk searches in SPL to detect PowerShell execution, process creation, network connections, file creation and registry changes in Windows and Sysmon logs. I mapped detections to MITRE ATT&CK, wrote investigation playbooks and automated validation with Python.
+**AI projects** &nbsp; [AuditMate AI](https://github.com/pchackmetry/auditmate-ai) for small business audit readiness · [AI Cyber Risk Platform](https://github.com/pchackmetry/ai-cyber-risk-platform) for risk assessment
 
-### Wazuh and Suricata home lab
+## Experience and education
 
-I brought Suricata network alerts into Wazuh alongside Windows endpoint logs. I configured vulnerability detection on Windows Server 2022 and documented how I resolved integration issues.
+**ITES Trainer · Nirmaan Organization**  
+Hyderabad · October 2026–present
 
-### [Windows Decoy File SOC Detector](https://github.com/pchackmetry/windows-decoy-file-soc-detector)
+**Cyber Lab Intern · Women Safety Wing Telangana**  
+Hyderabad · June 2025  
+Supported supervised case handling by gathering information from open sources (OSINT) and documenting findings.
 
-What happens when someone touches a file that nobody should need? This Windows lab uses a decoy file as a starting point for investigating endpoint activity with Python and Sysmon.
-
-![Python](https://img.shields.io/badge/Python-245476?style=flat-square&logo=python&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-1260A0?style=flat-square) ![Sysmon](https://img.shields.io/badge/Sysmon-0F766E?style=flat-square)
-
-## Risk and compliance
-
-I’m developing skills in SOC 2 readiness, third-party risk assessment and tracking evidence and remediation. I’m also studying ISO/IEC 42001 for AI governance.
-
-| Project | Focus |
-| --- | --- |
-| [AuditMate AI](https://github.com/pchackmetry/auditmate-ai) | An AI assistant for small businesses preparing for compliance audits. |
-| [AI Cyber Risk Platform](https://github.com/pchackmetry/ai-cyber-risk-platform) | A platform for assessing cyber risk and reviewing compliance with AI assistance. |
+**Chandigarh University** · Information Security, Class of 2026
 
 ## Selected certifications
 
 - **ISO/IEC 27001:2022 Information Security Associate** · SkillFront, August 2026
 - **GRC Fundamentals** · CyberExam, July 2026
-
-<p align="center">
-<a href="https://github.com/pchackmetry/GRC-Projects">GRC projects</a> ·
-<a href="https://www.linkedin.com/in/likithkumarkatakam/">LinkedIn</a> ·
-<a href="https://github.com/pchackmetry?tab=repositories">All repositories →</a>
-</p>
