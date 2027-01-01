@@ -1,28 +1,38 @@
-<div align="center">
-<h1>Katakam Likith Kumar</h1>
+<img width="100%" src="https://github.com/pchackmetry/pchackmetry/raw/main/portfolio-header.svg" alt="Katakam Likith Kumar — Security Operations, OSINT and GRC">
 
-**Security Operations · OSINT · Governance, Risk & Compliance**
+<p align="center"><b>Hyderabad, India</b> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/likithkumarkatakam/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://github.com/pchackmetry?tab=repositories">All repositories</a></p>
 
-**Hyderabad, India** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/likithkumarkatakam/) &nbsp; · &nbsp; [All repositories](https://github.com/pchackmetry?tab=repositories)
+I’m an Information Security graduate and ITES trainer looking for **entry-level roles in security operations, OSINT and GRC**. I investigate Windows alerts, verify claims using public sources and document how teams can reduce security risks.
 
-</div>
+<p align="center"><a href="#projects">Projects</a> &nbsp; / &nbsp; <a href="#osint">OSINT</a> &nbsp; / &nbsp; <a href="#research-and-awards">Research &amp; awards</a> &nbsp; / &nbsp; <a href="#experience">Experience</a> &nbsp; / &nbsp; <a href="#certifications">Certifications</a></p>
 
-I’m an Information Security graduate seeking **entry-level roles in security operations, OSINT and GRC**. In my Windows labs, I investigate which user and process triggered an alert. In my risk assessments, I document what could go wrong, which controls could reduce the risk and who owns the follow-up.
+## Projects
 
-[Research and achievements](#research-and-achievements) · [Selected projects](#selected-projects) · [Certifications](#selected-certifications)
+> **Featured investigation &nbsp; / &nbsp; [PowerShell in Splunk](https://github.com/pchackmetry/splunk-security-validator)**
+>
+> **Should this PowerShell launch be escalated?** My SPL query detects process creation in Sysmon Event ID 1. I check the account, parent process and command line, then look for related file and network activity. The lab confirms execution, but the evidence leaves intent unresolved.
+>
+> [Detection query](https://github.com/pchackmetry/splunk-security-validator/blob/main/queries/powershell_detection.md) &nbsp; → &nbsp; [Triage playbook](https://github.com/pchackmetry/splunk-security-validator/blob/main/docs/investigation_playbook.md) &nbsp; → &nbsp; [Investigation report](https://github.com/pchackmetry/splunk-security-validator/blob/main/reports/powershell_investigation.md)
 
-## Featured investigation · PowerShell in Splunk
+| Project | Focus |
+| :--- | :--- |
+| [Windows Decoy File SOC Detector](https://github.com/pchackmetry/windows-decoy-file-soc-detector) | Traced decoy file access to a user and process with Windows auditing, Sysmon and Python. |
+| [GRC case studies](https://github.com/pchackmetry/GRC-Projects) | Scored risks and assigned remediation owners for a fictional healthcare SaaS provider. Also covers SOC 2 readiness and CIS Controls. |
+| **Wazuh & Suricata** | Combined network alerts with Windows logs, configured vulnerability detection on Windows Server 2022 and documented troubleshooting steps. |
+| [AuditMate AI](https://github.com/pchackmetry/auditmate-ai) | Audit preparation for small businesses. |
+| [AI Cyber Risk Platform](https://github.com/pchackmetry/ai-cyber-risk-platform) | AI-assisted cyber risk assessment. |
 
-**Was this routine administration or activity worth escalating?** My SPL query flags PowerShell launches using Sysmon process creation events (Event ID 1). The investigation starts with the account, parent process and command line, then checks related file and network activity.
+## OSINT
 
-The lab report leaves the verdict open. The event confirms that PowerShell ran. Determining intent requires more context about the user’s actions.
+- **[India Cyber Events](https://github.com/pchackmetry/india-cyber-events-osint)** — A Python pipeline that screens public cybersecurity event listings, tracks previous alerts and sends updates through Telegram.
+- **[Digital arrest scams in India](https://github.com/pchackmetry/india-cyber-events-osint#research-sample)** — A comparison of two Ministry of Home Affairs replies that explains why blocked account totals cannot establish how many scams occurred. [View the research template](https://github.com/pchackmetry/india-cyber-events-osint#brief-template).
 
-[Detection query](https://github.com/pchackmetry/splunk-security-validator/blob/main/queries/powershell_detection.md) &nbsp; → &nbsp; [Triage playbook](https://github.com/pchackmetry/splunk-security-validator/blob/main/docs/investigation_playbook.md) &nbsp; → &nbsp; [Investigation report](https://github.com/pchackmetry/splunk-security-validator/blob/main/reports/powershell_investigation.md)
-
-## Research and achievements
+## Research and awards
 
 **[Flow-Based Traffic Analysis for Honeypot-Driven Threat Intelligence](https://www.linkedin.com/in/likithkumarkatakam/details/publications/)**  
-I presented this paper at the 4th International Conference on Cybersecurity and Generative Artificial Intelligence (CYBERGENAI 2026) at SRM Institute of Science and Technology, Ramapuram, Chennai, on 13 March 2026. The paper explores how network traffic flows captured by honeypots can inform threat intelligence.
+*CYBERGENAI 2026 · SRM Institute of Science and Technology, Chennai · 13 March 2026*
+
+I presented this paper at the 4th International Conference on Cybersecurity and Generative Artificial Intelligence. It explores how traffic flows captured by honeypots can inform threat intelligence.
 
 | Year | Recognition |
 | --- | --- |
@@ -32,34 +42,18 @@ I presented this paper at the 4th International Conference on Cybersecurity and 
 
 [View honors and awards on LinkedIn](https://www.linkedin.com/in/likithkumarkatakam/details/honors/)
 
-## Open-source intelligence (OSINT)
+## Experience
 
-During my Cyber Lab internship with Women Safety Wing Telangana, I used public sources to support supervised case documentation. My public portfolio uses separate examples.
-
-- **[India Cyber Events](https://github.com/pchackmetry/india-cyber-events-osint)** — A Python pipeline that screens public cybersecurity event listings, tracks previous alerts and sends updates through Telegram.
-- **[Digital arrest scams in India](https://github.com/pchackmetry/india-cyber-events-osint#research-sample)** — A comparison of two Ministry of Home Affairs replies that explains why blocked account totals cannot establish how many scams occurred. [View the research template](https://github.com/pchackmetry/india-cyber-events-osint#brief-template).
-
-## Selected projects
-
-| Project | What I worked on |
-| :--- | :--- |
-| [Windows Decoy File SOC Detector](https://github.com/pchackmetry/windows-decoy-file-soc-detector) | Used Windows auditing, Sysmon and Python to trace access to a decoy file back to a user and process. |
-| [GRC case studies](https://github.com/pchackmetry/GRC-Projects) | Scored risks for a fictional healthcare SaaS provider, recommended controls and tracked remediation owners. The portfolio also covers SOC 2 readiness and CIS Controls. |
-| Wazuh and Suricata home lab | Integrated Suricata alerts with Windows logs in Wazuh and configured vulnerability detection on Windows Server 2022. Published troubleshooting notes on the integration. |
-
-**AI projects** &nbsp; [AuditMate AI](https://github.com/pchackmetry/auditmate-ai) for small business audit readiness · [AI Cyber Risk Platform](https://github.com/pchackmetry/ai-cyber-risk-platform) for risk assessment
-
-## Experience and education
-
-**ITES Trainer · Nirmaan Organization**  
+**ITES Trainer** · Nirmaan Organization  
 Hyderabad · October 2026–present
 
-**Cyber Lab Intern · Women Safety Wing Telangana**  
-Hyderabad · June 2025
+**Cyber Lab Intern** · Women Safety Wing Telangana  
+Hyderabad · June 2025  
+I used public sources to support supervised case documentation. The examples in this portfolio are separate from internship casework.
 
-**Chandigarh University** · Information Security, Class of 2026
+**Education** · Information Security, Chandigarh University · Class of 2026
 
-## Selected certifications
+## Certifications
 
 - **ISO/IEC 27001:2022 Information Security Associate** · SkillFront, August 2026
 - **GRC Fundamentals** · CyberExam, July 2026
