@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<title>Katakam Likith Kumar — Security Operations, OSINT and GRC</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#091526"/><stop offset="1" stop-color="#112845"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#091526" stop-opacity="0"/><stop offset=".42" stop-color="#4adaca"/><stop offset="1" stop-color="#859cff"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#91c9f5" opacity=".22"/></pattern>
+<clipPath id="edge"><rect width="1200" height="300" rx="22"/></clipPath></defs>
+<g clip-path="url(#edge)"><rect width="1200" height="300" fill="url(#bg)"/><rect x="695" width="505" height="300" fill="url(#dots)"/>
+<g fill="none" stroke="url(#line)" stroke-width="1.5"><path d="M620 260 C810 310 838 -130 986 101 S1175 260 1260 25"/>
+<path d="M620 262 C810 305 838 -121 986 104 S1175 251 1260 29"/>
+<path d="M620 264 C810 300 838 -112 986 107 S1175 242 1260 33"/>
+<path d="M620 266 C810 295 838 -103 986 110 S1175 233 1260 37"/>
+<path d="M620 268 C810 290 838 -94 986 113 S1175 224 1260 41"/>
+<path d="M620 270 C810 285 838 -85 986 116 S1175 215 1260 45"/>
+<path d="M620 272 C810 280 838 -76 986 119 S1175 206 1260 49"/>
+<path d="M620 274 C810 275 838 -67 986 122 S1175 197 1260 53"/>
+<path d="M620 276 C810 270 838 -58 986 125 S1175 188 1260 57"/>
+<path d="M620 278 C810 265 838 -49 986 128 S1175 179 1260 61"/>
+<path d="M620 280 C810 260 838 -40 986 131 S1175 170 1260 65"/>
+<path d="M620 282 C810 255 838 -31 986 134 S1175 161 1260 69"/>
+<path d="M620 284 C810 250 838 -22 986 137 S1175 152 1260 73"/>
+<path d="M620 286 C810 245 838 -13 986 140 S1175 143 1260 77"/>
+<path d="M620 288 C810 240 838 -4 986 143 S1175 134 1260 81"/>
+<path d="M620 290 C810 235 838 5 986 146 S1175 125 1260 85"/>
+<path d="M620 292 C810 230 838 14 986 149 S1175 116 1260 89"/>
+<path d="M620 294 C810 225 838 23 986 152 S1175 107 1260 93"/>
+<path d="M620 296 C810 220 838 32 986 155 S1175 98 1260 97"/>
+<path d="M620 298 C810 215 838 41 986 158 S1175 89 1260 101"/>
+<path d="M620 300 C810 210 838 50 986 161 S1175 80 1260 105"/>
+<path d="M620 302 C810 205 838 59 986 164 S1175 71 1260 109"/>
+<path d="M620 304 C810 200 838 68 986 167 S1175 62 1260 113"/>
+<path d="M620 306 C810 195 838 77 986 170 S1175 53 1260 117"/>
+<path d="M620 308 C810 190 838 86 986 173 S1175 44 1260 121"/>
+<path d="M620 310 C810 185 838 95 986 176 S1175 35 1260 125"/>
+<path d="M620 312 C810 180 838 104 986 179 S1175 26 1260 129"/>
+<path d="M620 314 C810 175 838 113 986 182 S1175 17 1260 133"/>
+<path d="M620 316 C810 170 838 122 986 185 S1175 8 1260 137"/>
+<path d="M620 318 C810 165 838 131 986 188 S1175 -1 1260 141"/>
+<path d="M620 320 C810 160 838 140 986 191 S1175 -10 1260 145"/>
+<path d="M620 322 C810 155 838 149 986 194 S1175 -19 1260 149"/>
+<path d="M620 324 C810 150 838 158 986 197 S1175 -28 1260 153"/>
+<path d="M620 326 C810 145 838 167 986 200 S1175 -37 1260 157"/>
+<path d="M620 328 C810 140 838 176 986 203 S1175 -46 1260 161"/>
+<path d="M620 330 C810 135 838 185 986 206 S1175 -55 1260 165"/>
+<path d="M620 332 C810 130 838 194 986 209 S1175 -64 1260 169"/>
+<path d="M620 334 C810 125 838 203 986 212 S1175 -73 1260 173"/></g>
+<g font-family="DejaVu Sans,Arial,sans-serif"><path d="M57 67h38" stroke="#59e6ce" stroke-width="4"/><text x="112" y="74" fill="#67e8d1" font-size="20" font-weight="bold" letter-spacing="4">CYBERSECURITY</text>
+<text x="52" y="163" font-size="58" font-weight="bold" letter-spacing="-2" fill="#f5faff">Katakam Likith Kumar</text>
+<text x="57" y="226" fill="#c1d5ec" font-size="28">Security Operations<tspan fill="#59e6ce">   /   </tspan>OSINT<tspan fill="#59e6ce">   /   </tspan>GRC</text></g></g></svg>
