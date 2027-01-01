@@ -38,15 +38,23 @@ I’m an **Information Security graduate** and **ITES trainer** based in Hyderab
 
 ---
 
-## 🚀 Projects
+## 🚀 Interactive demos
+
+Try these browser prototypes with sample data. They run locally in the page without live AI services or an extension install.
+
+| Demo | Try it |
+| --- | --- |
+| [AuditMate AI](https://pchackmetry.github.io/pchackmetry/#audit) | Change a control status and review the evidence still needed. [Project](https://github.com/pchackmetry/auditmate-ai) |
+| [AI Cyber Risk Platform](https://pchackmetry.github.io/pchackmetry/#risk) | Clear a simulated finding and compare risk scores. [Project](https://github.com/pchackmetry/ai-cyber-risk-platform) |
+| [ContextGuard](https://pchackmetry.github.io/pchackmetry/#guard) | Mask and restore sample emails and ticket IDs in a standalone simulation. |
+
+## Security labs and case studies
 
 | Project | Focus |
 | :--- | :--- |
 | [Windows Decoy File SOC Detector](https://github.com/pchackmetry/windows-decoy-file-soc-detector) | Traced decoy file access to a user and process with Windows auditing, Sysmon and Python. |
 | [GRC case studies](https://github.com/pchackmetry/GRC-Projects) | Scored risks and assigned remediation owners for a fictional healthcare SaaS provider. Also covers SOC 2 readiness and CIS Controls. |
 | **Wazuh & Suricata** | Combined network alerts with Windows logs, configured vulnerability detection on Windows Server 2022 and documented troubleshooting steps. |
-| [AuditMate AI](https://github.com/pchackmetry/auditmate-ai) | Audit preparation for small businesses. |
-| [AI Cyber Risk Platform](https://github.com/pchackmetry/ai-cyber-risk-platform) | AI-assisted cyber risk assessment. |
 
 ## 🔍 OSINT
 
