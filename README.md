@@ -2,7 +2,7 @@
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1400&color=8875F7&center=true&vCenter=true&width=580&lines=Security+Operations+%7C+OSINT+%7C+GRC;Investigating+Windows+alerts;Researching+honeypot+traffic;Building+security+automation" alt="Security Operations · OSINT · GRC"></p>
 
-<p align="center"><a href="https://github.com/pchackmetry/splunk-security-validator"><img src="https://img.shields.io/badge/SOC_Labs-6753CC?style=for-the-badge&logo=splunk&logoColor=white" alt="SOC Labs"></a> <a href="https://github.com/pchackmetry/india-cyber-events-osint"><img src="https://img.shields.io/badge/OSINT-087E89?style=for-the-badge&logo=python&logoColor=white" alt="OSINT"></a> <a href="https://github.com/pchackmetry/GRC-Projects"><img src="https://img.shields.io/badge/GRC-414B62?style=for-the-badge&logo=github&logoColor=white" alt="GRC"></a></p>
+<p align="center"><a href="https://github.com/likithkumark/splunk-security-validator"><img src="https://img.shields.io/badge/SOC_Labs-6753CC?style=for-the-badge&logo=splunk&logoColor=white" alt="SOC Labs"></a> <a href="https://github.com/likithkumark/india-cyber-events-osint"><img src="https://img.shields.io/badge/OSINT-087E89?style=for-the-badge&logo=python&logoColor=white" alt="OSINT"></a> <a href="https://github.com/likithkumark/GRC-Projects"><img src="https://img.shields.io/badge/GRC-414B62?style=for-the-badge&logo=github&logoColor=white" alt="GRC"></a></p>
 
 ---
 
@@ -16,13 +16,13 @@ I’m an **Information Security graduate** and **ITES trainer** based in Hyderab
 
 ---
 
-## 🌟 Featured project · [Splunk Security Validator](https://github.com/pchackmetry/splunk-security-validator)
+## 🌟 Featured project · [Splunk Security Validator](https://github.com/likithkumark/splunk-security-validator)
 
 > **Should this PowerShell launch be escalated?**
 >
 > My SPL query detects PowerShell launches in Sysmon Event ID 1. I review the account, parent process and command line alongside file and network activity. The lab confirms execution, but the evidence leaves intent unresolved.
 
-[Detection query](https://github.com/pchackmetry/splunk-security-validator/blob/main/queries/powershell_detection.md) &nbsp; → &nbsp; [Triage playbook](https://github.com/pchackmetry/splunk-security-validator/blob/main/docs/investigation_playbook.md) &nbsp; → &nbsp; [Investigation report](https://github.com/pchackmetry/splunk-security-validator/blob/main/reports/powershell_investigation.md)
+[Detection query](https://github.com/likithkumark/splunk-security-validator/blob/main/queries/powershell_detection.md) &nbsp; → &nbsp; [Triage playbook](https://github.com/likithkumark/splunk-security-validator/blob/main/docs/investigation_playbook.md) &nbsp; → &nbsp; [Investigation report](https://github.com/likithkumark/splunk-security-validator/blob/main/reports/powershell_investigation.md)
 
 ---
 
@@ -44,22 +44,22 @@ Try these browser prototypes with sample data. They run locally in the page with
 
 | Demo | Try it |
 | --- | --- |
-| [AuditMate AI](https://pchackmetry.github.io/pchackmetry/#audit) | Change a control status and review the evidence still needed. [Project](https://github.com/pchackmetry/auditmate-ai) |
-| [AI Cyber Risk Platform](https://pchackmetry.github.io/pchackmetry/#risk) | Clear a simulated finding and compare risk scores. [Project](https://github.com/pchackmetry/ai-cyber-risk-platform) |
-| [ContextGuard](https://pchackmetry.github.io/pchackmetry/#guard) | Mask and restore sample emails and ticket IDs in a standalone simulation. |
+| [AuditMate AI](https://likithkumark.github.io/likithkumark/#audit) | Change a control status and review the evidence still needed. [Project](https://github.com/likithkumark/auditmate-ai) |
+| [AI Cyber Risk Platform](https://likithkumark.github.io/likithkumark/#risk) | Clear a simulated finding and compare risk scores. [Project](https://github.com/likithkumark/ai-cyber-risk-platform) |
+| [ContextGuard](https://likithkumark.github.io/likithkumark/#guard) | Mask and restore sample emails and ticket IDs in a standalone simulation. |
 
 ## Security labs and case studies
 
 | Project | Focus |
 | :--- | :--- |
-| [Windows Decoy File SOC Detector](https://github.com/pchackmetry/windows-decoy-file-soc-detector) | Traced decoy file access to a user and process with Windows auditing, Sysmon and Python. |
-| [GRC case studies](https://github.com/pchackmetry/GRC-Projects) | Scored risks and assigned remediation owners for a fictional healthcare SaaS provider. Also covers SOC 2 readiness and CIS Controls. |
+| [Windows Decoy File SOC Detector](https://github.com/likithkumark/windows-decoy-file-soc-detector) | Traced decoy file access to a user and process with Windows auditing, Sysmon and Python. |
+| [GRC case studies](https://github.com/likithkumark/GRC-Projects) | Scored risks and assigned remediation owners for a fictional healthcare SaaS provider. Also covers SOC 2 readiness and CIS Controls. |
 | **Wazuh & Suricata** | Combined network alerts with Windows logs, configured vulnerability detection on Windows Server 2022 and documented troubleshooting steps. |
 
 ## 🔍 OSINT
 
-- **[India Cyber Events](https://github.com/pchackmetry/india-cyber-events-osint)** — A Python pipeline that screens public cybersecurity event listings, tracks previous alerts and sends updates through Telegram.
-- **[Digital arrest scams in India](https://github.com/pchackmetry/india-cyber-events-osint#research-sample)** — A comparison of two Ministry of Home Affairs replies that explains why blocked account totals cannot establish how many scams occurred. [View the research template](https://github.com/pchackmetry/india-cyber-events-osint#brief-template).
+- **[India Cyber Events](https://github.com/likithkumark/india-cyber-events-osint)** — A Python pipeline that screens public cybersecurity event listings, tracks previous alerts and sends updates through Telegram.
+- **[Digital arrest scams in India](https://github.com/likithkumark/india-cyber-events-osint#research-sample)** — A comparison of two Ministry of Home Affairs replies that explains why blocked account totals cannot establish how many scams occurred. [View the research template](https://github.com/likithkumark/india-cyber-events-osint#brief-template).
 
 ---
 
@@ -100,4 +100,4 @@ I used public sources to support supervised case documentation. The examples in 
 
 ## 🤝 Connect with me
 
-<p align="center"><a href="https://www.linkedin.com/in/likithkumarkatakam/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a> <a href="https://github.com/pchackmetry?tab=repositories"><img src="https://img.shields.io/badge/Repositories-252937?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/likithkumarkatakam/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a> <a href="https://github.com/likithkumark?tab=repositories"><img src="https://img.shields.io/badge/Repositories-252937?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a></p>
