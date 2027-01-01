@@ -90,10 +90,6 @@ I used public sources to support supervised case documentation. The examples in 
 
 ---
 
-## 📈 Contribution activity
-
-[![Recent contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=pchackmetry&bg_color=00000000&color=8B80F9&line=8875F7&point=17B8AB&area=true&hide_border=true&hide_title=true)](https://github.com/pchackmetry#js-contribution-activity-description)
-
 ## 🤝 Connect with me
 
 <p align="center"><a href="https://www.linkedin.com/in/likithkumarkatakam/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a> <a href="https://github.com/pchackmetry?tab=repositories"><img src="https://img.shields.io/badge/Repositories-252937?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a></p>
